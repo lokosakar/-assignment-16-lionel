@@ -14,7 +14,7 @@ const { Header, Sider, Content, Footer } = Layout;
 export default function HomePage() {
   return (
     <Layout style={{ minHeight: "100vh" }}>
-      {/* Sidebar */}
+
       <Sider breakpoint="lg" collapsedWidth="0">
         <div
           style={{
@@ -47,7 +47,7 @@ export default function HomePage() {
         />
       </Sider>
 
-      {/* Main right side */}
+     
       <Layout>
         <Header
           style={{
